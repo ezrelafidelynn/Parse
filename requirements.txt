@@ -1,0 +1,11 @@
+# No dependencies required for core functionality
+# All modules use Python standard library only
+
+# Optional: For testing
+pytest>=7.0.0
+
+# Optional: For code formatting
+black>=22.0.0
+
+# Optional: For type checking
+mypy>=0.950
